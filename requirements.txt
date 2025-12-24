@@ -1,0 +1,9 @@
+streamlit>=1.36.0
+ultralytics>=8.3.0
+# OpenCV 4.12+ на Windows тянет NumPy 2.x, что часто ломает окружения.
+# Держим стабильный стек: NumPy < 2 + совместимый OpenCV.
+opencv-python-headless==4.11.0.86
+numpy>=1.23,<2.0
+pillow>=10.0.0
+pandas>=2.0.0
+
