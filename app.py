@@ -19,7 +19,7 @@ from helmet_pipeline import (
 )
 
 
-APP_TITLE = "Helmet Detector (bikers)"
+APP_TITLE = "Helmet Detector"
 
 
 def _load_image(file) -> Image.Image:
@@ -43,9 +43,6 @@ def _results_to_df(res: PipelineResult) -> "pd.DataFrame":
 def main() -> None:
     st.set_page_config(page_title=APP_TITLE, layout="wide")
     st.title(APP_TITLE)
-    st.caption(
-        "Загрузка изображения → поиск людей (YOLO pose) → crop головы → классификация шлем/без шлема → отрисовка."
-    )
 
     with st.sidebar:
         st.subheader("Настройки")
